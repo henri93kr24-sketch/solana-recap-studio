@@ -1,6 +1,8 @@
 # Solana Daily Recap Studio
 
-**Live demo:** https://solana-recap-studio.vercel.app
+**Live demo:** https://solana-recap-studio.vercel.app  
+**Source code:** https://github.com/henri93kr24-sketch/solana-recap-studio  
+**Built by:** [@HenriLee92](https://x.com/HenriLee92)
 
 Solana Daily Recap Studio turns CoinGecko data into a daily recap of what happened on Solana, then writes it up as ready-to-post X thread drafts (English and Korean) and a 1200 x 675 share card (PNG).
 
