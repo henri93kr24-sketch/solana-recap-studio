@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Daily Recap Studio</title>
+<meta name="description" content="Turn CoinGecko onchain data into a Solana daily recap, X thread drafts (EN/KO) and a share card.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="orb"></span><div><h1>Solana Daily Recap Studio</h1><p id="sub">Loading today's Solana data from CoinGecko...</p></div></div>
+  <div class="ctl">
+    <div class="seg" role="group" aria-label="Language"><button id="l-en" class="on">EN</button><button id="l-ko">한국어</button></div>
+    <button id="refresh" class="ghost">Refresh</button>
+  </div>
+</header>
+<main>
+  <div id="err" class="err" hidden></div>
+  <section id="stats" class="stats"></section>
+  <div class="cols">
+    <section class="panel"><h2>Insights <small>rule-based, computed from the numbers</small></h2><ul id="insights" class="insights"></ul></section>
+    <section class="panel"><h2>X thread draft <small id="tl"></small></h2>
+      <div class="row"><button id="copyall" class="solid">Copy full thread</button></div>
+      <ol id="thread" class="thread"></ol>
+    </section>
+  </div>
+  <section class="panel"><h2>Share card <small>1200 x 675 PNG</small></h2>
+    <canvas id="card" width="1200" height="675"></canvas>
+    <div class="row"><button id="dl" class="solid">Download card PNG</button><span id="dlmsg" class="muted"></span></div>
+  </section>
+  <section class="panel"><h2>Pools behind the recap</h2><div id="tables"></div></section>
+  <section class="panel notes"><h2>Filters &amp; method</h2><div id="filters"></div></section>
+</main>
+<footer>
+  <a class="cg" href="https://www.coingecko.com/en/api?utm_source=solana-recap-studio&utm_medium=referral" target="_blank" rel="noopener">Data provided by CoinGecko</a>
+  <span>Built by <a href="https://x.com/HenriLee92" target="_blank" rel="noopener">@HenriLee92</a> for the CoinGecko x Superteam Long Tail hackathon.</span>
+  <span>Not financial advice. Descriptive stats only, no predictions.</span>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

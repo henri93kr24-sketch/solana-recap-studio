@@ -1,0 +1,14 @@
+{
+  "name": "solana-recap-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Solana Daily Recap Studio - CoinGecko data to X thread drafts and share cards",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node scripts/selftest.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

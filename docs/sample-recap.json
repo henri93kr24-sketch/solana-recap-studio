@@ -1,0 +1,1041 @@
+{
+  "generatedAt": "2026-12-12T22:05:15.524Z",
+  "kst": {
+    "date": "2026-12-13",
+    "time": "07:05",
+    "tz": "KST (UTC+9)"
+  },
+  "network": "solana",
+  "sol": {
+    "priceUsd": 57.58,
+    "change1hPct": 0.0892,
+    "change24hPct": 1.19806,
+    "change7dPct": 1.9459,
+    "volume24hUsd": 1875704216,
+    "marketCapUsd": 34219334546,
+    "rank": 7,
+    "volumeShift": {
+      "now": 1870738805.3412175,
+      "dayAgo": 2889434793.3388557,
+      "shiftPct": -35.25589123333338
+    }
+  },
+  "market": {
+    "totalMarketCapUsd": 1770994066314.5383,
+    "marketCapChange24hPct": -0.9061060380660048,
+    "totalVolume24hUsd": 39509050884.07126,
+    "btcDominancePct": 54.486421036591636,
+    "solDominancePct": 1.9297276374250643,
+    "fearGreed": {
+      "value": 15,
+      "sentiment": "extreme_fear"
+    }
+  },
+  "memeCategory": {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "marketCapUsd": 1637875344.8117924,
+    "marketCapChange24hPct": -0.7282490669460119,
+    "volume24hUsd": 210604297.15716505
+  },
+  "movers": {
+    "gainers": [
+      {
+        "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "dex": "pumpswap",
+        "symbol": "TWO",
+        "name": "TwoStrangers",
+        "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "quote": "SOL",
+        "priceUsd": 0.001464453376,
+        "fdvUsd": 1404338.83055459,
+        "liquidityUsd": 101329.5436,
+        "volume24hUsd": 1062327.32138752,
+        "volume1hUsd": 38411.5351663573,
+        "change": {
+          "h1": 8.43,
+          "h6": 13.11,
+          "h24": 49.78
+        },
+        "buys24h": 7247,
+        "sells24h": 7354,
+        "buyers24h": 2104,
+        "sellers24h": 2379,
+        "createdAt": "2026-12-09T12:10:13Z",
+        "ageHours": 81.9,
+        "url": "https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "hourly": {
+          "volumeLast24h": 943428.551852132,
+          "volumePrev24h": 2034232.4988655578,
+          "volumeShiftPct": -53.622383263552265,
+          "last6hShareOfVolume": 0.18326427279958699,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 85.31151693815417,
+          "fromPeakPct": -49.87263397070767
+        },
+        "label": "TWO"
+      },
+      {
+        "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+        "dex": "pumpswap",
+        "symbol": "PENGUIN",
+        "name": "Nietzschean Pengui",
+        "token": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+        "quote": "SOL",
+        "priceUsd": 0.0007799018581,
+        "fdvUsd": 779811.684806249,
+        "liquidityUsd": 151859.5377,
+        "volume24hUsd": 368188.139645944,
+        "volume1hUsd": 4158.7003397772,
+        "change": {
+          "h1": -0.16,
+          "h6": -12.96,
+          "h24": 43.44
+        },
+        "buys24h": 2328,
+        "sells24h": 2233,
+        "buyers24h": 925,
+        "sellers24h": 968,
+        "createdAt": "2026-01-16T19:29:12Z",
+        "ageHours": 7922.6,
+        "url": "https://www.geckoterminal.com/solana/pools/DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+        "hourly": {
+          "volumeLast24h": 357351.3254798148,
+          "volumePrev24h": 498813.2838388218,
+          "volumeShiftPct": -28.359701504003386,
+          "last6hShareOfVolume": 0.1326964844512476,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 170.84047636401536,
+          "fromPeakPct": -27.04552741211277
+        },
+        "label": "PENGUIN"
+      },
+      {
+        "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+        "dex": "pumpswap",
+        "symbol": "mihao",
+        "name": "ni hao cat",
+        "token": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+        "quote": "SOL",
+        "priceUsd": 0.003462297818,
+        "fdvUsd": 3257289.07449128,
+        "liquidityUsd": 223575.312,
+        "volume24hUsd": 419770.796414322,
+        "volume1hUsd": 5589.7665176496,
+        "change": {
+          "h1": -0.01,
+          "h6": 1.08,
+          "h24": 29.26
+        },
+        "buys24h": 2950,
+        "sells24h": 2193,
+        "buyers24h": 1019,
+        "sellers24h": 912,
+        "createdAt": "2026-10-25T16:43:15Z",
+        "ageHours": 1157.4,
+        "url": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+        "hourly": {
+          "volumeLast24h": 390155.57447260956,
+          "volumePrev24h": 279999.0476942673,
+          "volumeShiftPct": 39.34175051145989,
+          "last6hShareOfVolume": 0.18076087619214917,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 26.273143901297136,
+          "fromPeakPct": -10.490160653924496
+        },
+        "label": "mihao"
+      },
+      {
+        "pool": "4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar",
+        "dex": "raydium",
+        "symbol": "GIGA",
+        "name": "GIGACHAD",
+        "token": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+        "quote": "SOL",
+        "priceUsd": 0.001447075483,
+        "fdvUsd": 13897313.9072402,
+        "liquidityUsd": 1012463.0861,
+        "volume24hUsd": 262505.974374042,
+        "volume1hUsd": 89508.5561520517,
+        "change": {
+          "h1": -8.06,
+          "h6": 25.56,
+          "h24": 23.96
+        },
+        "buys24h": 2095,
+        "sells24h": 3463,
+        "buyers24h": 308,
+        "sellers24h": 245,
+        "createdAt": "2026-05-01T00:01:14Z",
+        "ageHours": 5422.1,
+        "url": "https://www.geckoterminal.com/solana/pools/4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar",
+        "hourly": null,
+        "label": "GIGA"
+      },
+      {
+        "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+        "dex": "orca",
+        "symbol": "STONK",
+        "name": "STONK",
+        "token": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "quote": "SOL",
+        "priceUsd": 0.06176787261,
+        "fdvUsd": 46764927.7746992,
+        "liquidityUsd": 1026362.5209,
+        "volume24hUsd": 1008157.74404456,
+        "volume1hUsd": 57512.4930396699,
+        "change": {
+          "h1": 0.37,
+          "h6": 4.96,
+          "h24": 21.66
+        },
+        "buys24h": 2794,
+        "sells24h": 2098,
+        "buyers24h": 1096,
+        "sellers24h": 1000,
+        "createdAt": "2026-08-05T03:58:13Z",
+        "ageHours": 3114.1,
+        "url": "https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+        "hourly": null,
+        "label": "STONK"
+      }
+    ],
+    "losers": [
+      {
+        "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+        "dex": "raydium",
+        "symbol": "PONKE",
+        "name": "Ponke",
+        "token": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+        "quote": "SOL",
+        "priceUsd": 0.01291638546,
+        "fdvUsd": 7175462.03150353,
+        "liquidityUsd": 844636.2098,
+        "volume24hUsd": 606270.28709732,
+        "volume1hUsd": 4739.7789281344,
+        "change": {
+          "h1": -0.07,
+          "h6": -4.09,
+          "h24": -25.21
+        },
+        "buys24h": 4479,
+        "sells24h": 2898,
+        "buyers24h": 516,
+        "sellers24h": 425,
+        "createdAt": "2023-12-24T04:10:28Z",
+        "ageHours": 26033.9,
+        "url": "https://www.geckoterminal.com/solana/pools/5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+        "hourly": {
+          "volumeLast24h": 576461.8836882908,
+          "volumePrev24h": 994545.4126623,
+          "volumeShiftPct": -42.03765093590255,
+          "last6hShareOfVolume": 0.05591422501232058,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 14.530740855223945,
+          "fromPeakPct": -39.088299719100426
+        },
+        "label": "PONKE"
+      },
+      {
+        "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+        "dex": "pumpswap",
+        "symbol": "JOB",
+        "name": "DogWifJob",
+        "token": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+        "quote": "SOL",
+        "priceUsd": 0.001985429769,
+        "fdvUsd": 1933981.60832867,
+        "liquidityUsd": 159067.0819,
+        "volume24hUsd": 1113415.90077177,
+        "volume1hUsd": 78944.4751766752,
+        "change": {
+          "h1": -3.68,
+          "h6": -4.58,
+          "h24": -22.69
+        },
+        "buys24h": 10493,
+        "sells24h": 7853,
+        "buyers24h": 422,
+        "sellers24h": 396,
+        "createdAt": "2026-10-27T19:13:28Z",
+        "ageHours": 1106.9,
+        "url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+        "hourly": {
+          "volumeLast24h": 1050869.5977788088,
+          "volumePrev24h": 903225.6150238939,
+          "volumeShiftPct": 16.346301555122423,
+          "last6hShareOfVolume": 0.20077742399615472,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": -42.2815993598459,
+          "fromPeakPct": -44.98793549806373
+        },
+        "label": "JOB"
+      },
+      {
+        "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "dex": "pumpswap",
+        "symbol": "Punch",
+        "name": "パンチ",
+        "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "quote": "SOL",
+        "priceUsd": 0.002224706949,
+        "fdvUsd": 2223993.93402186,
+        "liquidityUsd": 325979.0312,
+        "volume24hUsd": 2401908.90174042,
+        "volume1hUsd": 76041.6875012465,
+        "change": {
+          "h1": -4.76,
+          "h6": -17.4,
+          "h24": -20.3
+        },
+        "buys24h": 14603,
+        "sells24h": 11231,
+        "buyers24h": 4084,
+        "sellers24h": 4109,
+        "createdAt": "2026-02-05T09:01:05Z",
+        "ageHours": 7453.1,
+        "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "hourly": {
+          "volumeLast24h": 2156976.193307779,
+          "volumePrev24h": 14297873.910190968,
+          "volumeShiftPct": -84.9140074471466,
+          "last6hShareOfVolume": 0.20031385091967432,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 606.4443629721695,
+          "fromPeakPct": -73.74762183755146
+        },
+        "label": "Punch"
+      },
+      {
+        "pool": "3Uq381E8SfUit1AG5zXMQC9VmjJJJDMzenPm26DkvLeK",
+        "dex": "meteora-damm-v2",
+        "symbol": "1WIN",
+        "name": "1win Token",
+        "token": "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win",
+        "quote": "SOL",
+        "priceUsd": 0.02510233495,
+        "fdvUsd": 25091013.1223184,
+        "liquidityUsd": 611855.1245,
+        "volume24hUsd": 323190.954879138,
+        "volume1hUsd": 9096.034615371,
+        "change": {
+          "h1": 0.14,
+          "h6": -1.48,
+          "h24": -13.06
+        },
+        "buys24h": 660,
+        "sells24h": 1599,
+        "buyers24h": 498,
+        "sellers24h": 439,
+        "createdAt": "2026-11-02T20:53:15Z",
+        "ageHours": 961.2,
+        "url": "https://www.geckoterminal.com/solana/pools/3Uq381E8SfUit1AG5zXMQC9VmjJJJDMzenPm26DkvLeK",
+        "hourly": null,
+        "label": "1WIN"
+      },
+      {
+        "pool": "4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
+        "dex": "orca",
+        "symbol": "hyUSD",
+        "name": "hyUSD",
+        "token": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+        "quote": "USDC",
+        "priceUsd": 0.9492047678,
+        "fdvUsd": 6087862.4604568,
+        "liquidityUsd": 660371.12,
+        "volume24hUsd": 860403.809337628,
+        "volume1hUsd": 80.239979408,
+        "change": {
+          "h1": 1.92,
+          "h6": 41.34,
+          "h24": -5.05
+        },
+        "buys24h": 948,
+        "sells24h": 682,
+        "buyers24h": 151,
+        "sellers24h": 175,
+        "createdAt": "2025-10-29T10:31:23Z",
+        "ageHours": 9827.6,
+        "url": "https://www.geckoterminal.com/solana/pools/4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
+        "hourly": null,
+        "label": "hyUSD"
+      }
+    ]
+  },
+  "trending": {
+    "top": [
+      {
+        "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "dex": "pumpswap",
+        "symbol": "BEAT",
+        "name": "Heartbeat",
+        "token": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+        "quote": "SOL",
+        "priceUsd": 0.0014422805561363926,
+        "fdvUsd": 1364045.00105183,
+        "liquidityUsd": 105674.2167,
+        "volume24hUsd": 10162335.1451367,
+        "volume1hUsd": 401456.816072477,
+        "change": {
+          "h1": 10.712,
+          "h6": 50.168,
+          "h24": 5637.436
+        },
+        "buys24h": 121344,
+        "sells24h": 99237,
+        "buyers24h": 13214,
+        "sellers24h": 11249,
+        "createdAt": "2026-12-12T05:15:17Z",
+        "ageHours": 16.8,
+        "url": "https://www.geckoterminal.com/solana/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "hourly": {
+          "volumeLast24h": 10167083.024307227,
+          "volumePrev24h": null,
+          "volumeShiftPct": null,
+          "last6hShareOfVolume": 0.18344374208953632,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 5628.465023414556,
+          "fromPeakPct": -29.2325166252979
+        },
+        "label": "BEAT (3yEa..)"
+      },
+      {
+        "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+        "dex": "pumpswap",
+        "symbol": "CALYPSO",
+        "name": "Claudeligula",
+        "token": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+        "quote": "ANT",
+        "priceUsd": 0.0017415074038591564,
+        "fdvUsd": 1718838.8546127,
+        "liquidityUsd": 136549.1502,
+        "volume24hUsd": 4353107.99964042,
+        "volume1hUsd": 96445.1323142121,
+        "change": {
+          "h1": 5.288,
+          "h6": -6.351,
+          "h24": 49.368
+        },
+        "buys24h": 29200,
+        "sells24h": 25718,
+        "buyers24h": 7153,
+        "sellers24h": 6955,
+        "createdAt": "2026-12-11T20:10:12Z",
+        "ageHours": 25.9,
+        "url": "https://www.geckoterminal.com/solana/pools/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+        "hourly": {
+          "volumeLast24h": 3828069.826752717,
+          "volumePrev24h": null,
+          "volumeShiftPct": null,
+          "last6hShareOfVolume": 0.1398336601438091,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 3755.9184305925683,
+          "fromPeakPct": -20.523834570091392
+        },
+        "label": "CALYPSO"
+      },
+      {
+        "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "dex": "pumpswap",
+        "symbol": "Punch",
+        "name": "パンチ",
+        "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "quote": "SOL",
+        "priceUsd": 0.0022430433217398393,
+        "fdvUsd": 2223993.93402186,
+        "liquidityUsd": 325979.0312,
+        "volume24hUsd": 2401908.90174042,
+        "volume1hUsd": 76041.6875012465,
+        "change": {
+          "h1": -4.76,
+          "h6": -17.403,
+          "h24": -20.3
+        },
+        "buys24h": 14603,
+        "sells24h": 11231,
+        "buyers24h": 4084,
+        "sellers24h": 4109,
+        "createdAt": "2026-02-05T09:01:05Z",
+        "ageHours": 7453.1,
+        "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "hourly": {
+          "volumeLast24h": 2156976.193307779,
+          "volumePrev24h": 14297873.910190968,
+          "volumeShiftPct": -84.9140074471466,
+          "last6hShareOfVolume": 0.20031385091967432,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 606.4443629721695,
+          "fromPeakPct": -73.74762183755146
+        },
+        "label": "Punch"
+      },
+      {
+        "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+        "dex": "pumpswap",
+        "symbol": "PENGUIN",
+        "name": "Nietzschean Pengui",
+        "token": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+        "quote": "SOL",
+        "priceUsd": 0.0007794075110671248,
+        "fdvUsd": 779811.684806249,
+        "liquidityUsd": 151859.5377,
+        "volume24hUsd": 368188.139645944,
+        "volume1hUsd": 4158.7003397772,
+        "change": {
+          "h1": -0.163,
+          "h6": -12.96,
+          "h24": 43.444
+        },
+        "buys24h": 2328,
+        "sells24h": 2233,
+        "buyers24h": 925,
+        "sellers24h": 968,
+        "createdAt": "2026-01-16T19:29:12Z",
+        "ageHours": 7922.6,
+        "url": "https://www.geckoterminal.com/solana/pools/DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+        "hourly": {
+          "volumeLast24h": 357351.3254798148,
+          "volumePrev24h": 498813.2838388218,
+          "volumeShiftPct": -28.359701504003386,
+          "last6hShareOfVolume": 0.1326964844512476,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 170.84047636401536,
+          "fromPeakPct": -27.04552741211277
+        },
+        "label": "PENGUIN"
+      },
+      {
+        "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "dex": "pumpswap",
+        "symbol": "TWO",
+        "name": "TwoStrangers",
+        "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "quote": "SOL",
+        "priceUsd": 0.001464453375920453,
+        "fdvUsd": 1404338.83055459,
+        "liquidityUsd": 101329.5436,
+        "volume24hUsd": 1062327.32138752,
+        "volume1hUsd": 38411.5351663573,
+        "change": {
+          "h1": 8.43,
+          "h6": 13.111,
+          "h24": 49.775
+        },
+        "buys24h": 7247,
+        "sells24h": 7354,
+        "buyers24h": 2104,
+        "sellers24h": 2379,
+        "createdAt": "2026-12-09T12:10:13Z",
+        "ageHours": 81.9,
+        "url": "https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "hourly": {
+          "volumeLast24h": 943428.551852132,
+          "volumePrev24h": 2034232.4988655578,
+          "volumeShiftPct": -53.622383263552265,
+          "last6hShareOfVolume": 0.18326427279958699,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 85.31151693815417,
+          "fromPeakPct": -49.87263397070767
+        },
+        "label": "TWO"
+      }
+    ],
+    "listed": 20,
+    "listedAfterFilter": 13,
+    "shareNewerThan7d": 0.4
+  },
+  "newPools": [
+    {
+      "pool": "FzbwqPLGCn6Pa49hzaQPzsUoKMHVMjvhxdnhAbbaikQy",
+      "dex": "pumpswap",
+      "symbol": "BEAT",
+      "name": "Heartbeat",
+      "token": "Hrk7z2xTbgqRbacP127d3qRNz4ehFjNinoaNJaGvZjEQ",
+      "quote": "SOL",
+      "priceUsd": 0.0001016991691,
+      "fdvUsd": 101699.1691,
+      "liquidityUsd": 161640.9399,
+      "volume24hUsd": 14759290.8232211,
+      "volume1hUsd": 0,
+      "change": {
+        "h1": 0,
+        "h6": 0,
+        "h24": 133.19
+      },
+      "buys24h": 23665,
+      "sells24h": 15842,
+      "buyers24h": 1809,
+      "sellers24h": 21,
+      "createdAt": "2026-12-12T05:40:45Z",
+      "ageHours": 16.4,
+      "url": "https://www.geckoterminal.com/solana/pools/FzbwqPLGCn6Pa49hzaQPzsUoKMHVMjvhxdnhAbbaikQy",
+      "hourly": {
+        "volumeLast24h": 14760615.076114554,
+        "volumePrev24h": null,
+        "volumeShiftPct": null,
+        "last6hShareOfVolume": 0,
+        "hoursSinceLastTrade": 13.1,
+        "sinceFirstCandlePct": 97.06391533952518,
+        "fromPeakPct": -0.9497162084843414
+      },
+      "label": "BEAT (Hrk7..)"
+    },
+    {
+      "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "dex": "pumpswap",
+      "symbol": "BEAT",
+      "name": "Heartbeat",
+      "token": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+      "quote": "SOL",
+      "priceUsd": 0.001444539099,
+      "fdvUsd": 1364045.00105183,
+      "liquidityUsd": 105674.2167,
+      "volume24hUsd": 10162335.1451367,
+      "volume1hUsd": 401456.816072477,
+      "change": {
+        "h1": 10.71,
+        "h6": 50.17,
+        "h24": 5637.44
+      },
+      "buys24h": 121344,
+      "sells24h": 99237,
+      "buyers24h": 13214,
+      "sellers24h": 11249,
+      "createdAt": "2026-12-12T05:15:17Z",
+      "ageHours": 16.8,
+      "url": "https://www.geckoterminal.com/solana/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "hourly": {
+        "volumeLast24h": 10167083.024307227,
+        "volumePrev24h": null,
+        "volumeShiftPct": null,
+        "last6hShareOfVolume": 0.18344374208953632,
+        "hoursSinceLastTrade": 0,
+        "sinceFirstCandlePct": 5628.465023414556,
+        "fromPeakPct": -29.2325166252979
+      },
+      "label": "BEAT (3yEa..)"
+    },
+    {
+      "pool": "WscWqfEyaLVbEiLdmv2Yqj5TQWD4FAyDK1LVLubjUU3",
+      "dex": "pumpswap",
+      "symbol": "GORF",
+      "name": "GORF",
+      "token": "4rB3suzuCn1JfDC4UpQFfWDdTTk7ZJC3gtUtKrxbrqkz",
+      "quote": "SOL",
+      "priceUsd": 0.00008175791602,
+      "fdvUsd": 81757.91602,
+      "liquidityUsd": 139881.153,
+      "volume24hUsd": 9196037.87222107,
+      "volume1hUsd": 6428962.59416136,
+      "change": {
+        "h1": 24.05,
+        "h6": 37.09,
+        "h24": 37.09
+      },
+      "buys24h": 13458,
+      "sells24h": 6968,
+      "buyers24h": 2024,
+      "sellers24h": 16,
+      "createdAt": "2026-12-12T20:40:09Z",
+      "ageHours": 1.4,
+      "url": "https://www.geckoterminal.com/solana/pools/WscWqfEyaLVbEiLdmv2Yqj5TQWD4FAyDK1LVLubjUU3",
+      "hourly": {
+        "volumeLast24h": 9212532.696352847,
+        "volumePrev24h": null,
+        "volumeShiftPct": null,
+        "last6hShareOfVolume": 1,
+        "hoursSinceLastTrade": 0,
+        "sinceFirstCandlePct": 37.002383042734955,
+        "fromPeakPct": -1.0191443954844948
+      },
+      "label": "GORF"
+    },
+    {
+      "pool": "4QNPHRToed63LdB5WzM1uBcZvPpsTXKj7wJ3ohgmV9Rb",
+      "dex": "pumpswap",
+      "symbol": "TOWN",
+      "name": "townsquare",
+      "token": "8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9",
+      "quote": "SOL",
+      "priceUsd": 0.000002985147318,
+      "fdvUsd": 298514.7318,
+      "liquidityUsd": 58257.9089,
+      "volume24hUsd": 7440785.79341459,
+      "volume1hUsd": 430889.972069992,
+      "change": {
+        "h1": 4.08,
+        "h6": 25.92,
+        "h24": 125.94
+      },
+      "buys24h": 76738,
+      "sells24h": 71563,
+      "buyers24h": 4266,
+      "sellers24h": 1361,
+      "createdAt": "2026-12-12T02:09:21Z",
+      "ageHours": 19.9,
+      "url": "https://www.geckoterminal.com/solana/pools/4QNPHRToed63LdB5WzM1uBcZvPpsTXKj7wJ3ohgmV9Rb",
+      "hourly": {
+        "volumeLast24h": 7445513.025147174,
+        "volumePrev24h": null,
+        "volumeShiftPct": null,
+        "last6hShareOfVolume": 0.27260271305277306,
+        "hoursSinceLastTrade": 0,
+        "sinceFirstCandlePct": 127.28453484934774,
+        "fromPeakPct": -2.117963021066871
+      },
+      "label": "TOWN"
+    },
+    {
+      "pool": "2PNvvRQ7Q2dxj6jd3nDoCWHTcL2WXZqxna1pkT9diCBc",
+      "dex": "pumpswap",
+      "symbol": "ITL",
+      "name": "InterLink Labs",
+      "token": "7kSR8BDb639qLKufPhp2rPQqYQRvQqZR983oeSRKNAC2",
+      "quote": "SOL",
+      "priceUsd": 0.0001020822151,
+      "fdvUsd": 102082.2151,
+      "liquidityUsd": 179439.6902,
+      "volume24hUsd": 6805364.72560482,
+      "volume1hUsd": 4033288.87570512,
+      "change": {
+        "h1": 20.3,
+        "h6": 46.87,
+        "h24": 46.87
+      },
+      "buys24h": 11563,
+      "sells24h": 8013,
+      "buyers24h": 1982,
+      "sellers24h": 25,
+      "createdAt": "2026-12-12T20:14:47Z",
+      "ageHours": 1.8,
+      "url": "https://www.geckoterminal.com/solana/pools/2PNvvRQ7Q2dxj6jd3nDoCWHTcL2WXZqxna1pkT9diCBc",
+      "hourly": {
+        "volumeLast24h": 6816708.525066329,
+        "volumePrev24h": null,
+        "volumeShiftPct": null,
+        "last6hShareOfVolume": 1,
+        "hoursSinceLastTrade": 0,
+        "sinceFirstCandlePct": 48.21329831840926,
+        "fromPeakPct": -0.8253143202006652
+      },
+      "label": "ITL"
+    }
+  ],
+  "filters": {
+    "movers": {
+      "reserve_in_usd_min": 100000,
+      "h24_volume_usd_min": 250000,
+      "tx_count_min": 500,
+      "pool_created_hour_min": 48,
+      "note": "Gainers/losers need >= $100k liquidity, >= $250k 24h volume, >= 500 txs and a pool older than 48h so the 24h % change is a full-day move, not a launch spike. One pool per token (deepest liquidity)."
+    },
+    "trending": {
+      "reserve_in_usd_min": 50000,
+      "note": "CoinGecko trending list, keeping pools with >= $50k liquidity."
+    },
+    "newPools": {
+      "pool_created_hour_max": 24,
+      "reserve_in_usd_min": 20000,
+      "h24_volume_usd_min": 50000,
+      "note": "Pools created in the last 24h with >= $20k liquidity and >= $50k volume, ranked by 24h volume."
+    }
+  },
+  "source": {
+    "name": "CoinGecko API",
+    "url": "https://www.coingecko.com/en/api",
+    "network": "solana"
+  },
+  "meta": {
+    "upstreamCalls": 20,
+    "ms": 1240,
+    "warnings": []
+  },
+  "insights": [
+    {
+      "id": "sol-vs-market",
+      "en": "SOL trades at $57.58 (+1.20% in 24h, +1.95% in 7d). The total crypto market cap moved -0.91%, so SOL outperformed by 2.10%p.",
+      "ko": "SOL은 $57.58예요 (24시간 +1.20%, 7일 +1.95%). 같은 기간 전체 시총은 -0.91%라서 SOL이 2.10%p 더 강했어요.",
+      "data": {
+        "sol24h": 1.19806,
+        "market24h": -0.9061060380660048
+      }
+    },
+    {
+      "id": "sol-volume-shift",
+      "en": "SOL 24h volume is $1.87B, down 35% from $2.89B a day earlier.",
+      "ko": "SOL 24시간 거래량은 $1.87B예요. 하루 전($2.89B)보다 35% 줄었어요.",
+      "data": {
+        "now": 1870738805.3412175,
+        "dayAgo": 2889434793.3388557,
+        "shiftPct": -35.25589123333338
+      }
+    },
+    {
+      "id": "meme-vs-market",
+      "en": "CoinGecko's Solana Meme Coins category ($1.64B market cap) moved -0.73% in 24h vs -0.91% for the whole market (in line).",
+      "ko": "코인게코 솔라나 밈코인 카테고리(시총 $1.64B)는 24시간 -0.73%, 전체 시장은 -0.91%였어요 (비슷해요).",
+      "data": {
+        "e": -0.7282490669460119,
+        "mkt": -0.9061060380660048
+      }
+    },
+    {
+      "id": "fear-greed",
+      "en": "CoinGecko's Fear & Greed reading for the overall crypto market is 15 (extreme fear).",
+      "ko": "코인게코 공포·탐욕 지수는 15(extreme fear)예요. 코인 전체 시장 기준이에요.",
+      "data": {
+        "value": 15,
+        "sentiment": "extreme_fear"
+      }
+    },
+    {
+      "id": "top-gainer",
+      "en": "Top gainer among pools passing the liquidity filter: TWO +49.8% (24h volume $1.06M, liquidity $101K).",
+      "ko": "유동성 필터를 통과한 풀 중 24시간 최대 상승은 TWO +49.8%예요 (거래량 $1.06M, 유동성 $101K).",
+      "data": {
+        "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "dex": "pumpswap",
+        "symbol": "TWO",
+        "name": "TwoStrangers",
+        "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "quote": "SOL",
+        "priceUsd": 0.001464453376,
+        "fdvUsd": 1404338.83055459,
+        "liquidityUsd": 101329.5436,
+        "volume24hUsd": 1062327.32138752,
+        "volume1hUsd": 38411.5351663573,
+        "change": {
+          "h1": 8.43,
+          "h6": 13.11,
+          "h24": 49.78
+        },
+        "buys24h": 7247,
+        "sells24h": 7354,
+        "buyers24h": 2104,
+        "sellers24h": 2379,
+        "createdAt": "2026-12-09T12:10:13Z",
+        "ageHours": 81.9,
+        "url": "https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+        "hourly": {
+          "volumeLast24h": 943428.551852132,
+          "volumePrev24h": 2034232.4988655578,
+          "volumeShiftPct": -53.622383263552265,
+          "last6hShareOfVolume": 0.18326427279958699,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 85.31151693815417,
+          "fromPeakPct": -49.87263397070767
+        },
+        "label": "TWO"
+      }
+    },
+    {
+      "id": "top-loser",
+      "en": "Biggest drop among filtered pools: PONKE -25.2% (24h volume $606K, liquidity $845K).",
+      "ko": "필터를 통과한 풀 중 24시간 최대 하락은 PONKE -25.2%예요 (거래량 $606K, 유동성 $845K).",
+      "data": {
+        "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+        "dex": "raydium",
+        "symbol": "PONKE",
+        "name": "Ponke",
+        "token": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+        "quote": "SOL",
+        "priceUsd": 0.01291638546,
+        "fdvUsd": 7175462.03150353,
+        "liquidityUsd": 844636.2098,
+        "volume24hUsd": 606270.28709732,
+        "volume1hUsd": 4739.7789281344,
+        "change": {
+          "h1": -0.07,
+          "h6": -4.09,
+          "h24": -25.21
+        },
+        "buys24h": 4479,
+        "sells24h": 2898,
+        "buyers24h": 516,
+        "sellers24h": 425,
+        "createdAt": "2023-12-24T04:10:28Z",
+        "ageHours": 26033.9,
+        "url": "https://www.geckoterminal.com/solana/pools/5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+        "hourly": {
+          "volumeLast24h": 576461.8836882908,
+          "volumePrev24h": 994545.4126623,
+          "volumeShiftPct": -42.03765093590255,
+          "last6hShareOfVolume": 0.05591422501232058,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 14.530740855223945,
+          "fromPeakPct": -39.088299719100426
+        },
+        "label": "PONKE"
+      }
+    },
+    {
+      "id": "trending-flow",
+      "en": "Most-trending pool: BEAT (3yEa..)/SOL with $10.2M volume in 24h and 121,344 buys vs 99,237 sells (1.22 buys per sell). Buy/sell counts describe activity, not direction.",
+      "ko": "가장 많이 주목받은 풀은 BEAT (3yEa..)/SOL예요. 24시간 거래량 $10.2M, 매수 121,344건 대 매도 99,237건(매도 1건당 매수 1.22건)이에요. 매수/매도 건수는 활동량일 뿐 방향을 말해주진 않아요.",
+      "data": {
+        "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "dex": "pumpswap",
+        "symbol": "BEAT",
+        "name": "Heartbeat",
+        "token": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+        "quote": "SOL",
+        "priceUsd": 0.0014422805561363926,
+        "fdvUsd": 1364045.00105183,
+        "liquidityUsd": 105674.2167,
+        "volume24hUsd": 10162335.1451367,
+        "volume1hUsd": 401456.816072477,
+        "change": {
+          "h1": 10.712,
+          "h6": 50.168,
+          "h24": 5637.436
+        },
+        "buys24h": 121344,
+        "sells24h": 99237,
+        "buyers24h": 13214,
+        "sellers24h": 11249,
+        "createdAt": "2026-12-12T05:15:17Z",
+        "ageHours": 16.8,
+        "url": "https://www.geckoterminal.com/solana/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "hourly": {
+          "volumeLast24h": 10167083.024307227,
+          "volumePrev24h": null,
+          "volumeShiftPct": null,
+          "last6hShareOfVolume": 0.18344374208953632,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 5628.465023414556,
+          "fromPeakPct": -29.2325166252979
+        },
+        "label": "BEAT (3yEa..)"
+      }
+    },
+    {
+      "id": "trending-freshness",
+      "en": "8 of the 20 trending Solana pools are less than 7 days old.",
+      "ko": "트렌딩 솔라나 풀 20개 중 8개가 생성 7일 미만이에요.",
+      "data": {
+        "n": 8,
+        "total": 20
+      }
+    },
+    {
+      "id": "new-pool-survival",
+      "en": "Busiest new pool: BEAT (3yEa..)/SOL, 17h old, $10.2M volume on $106K liquidity. 18% of its 24h volume came in the last 6h, and price sits -29.2% from its hourly high.",
+      "ko": "가장 거래가 많은 신규 풀은 BEAT (3yEa..)/SOL예요. 생성 17시간, 유동성 $106K에 거래량 $10.2M이에요. 24시간 거래량의 18%가 최근 6시간에 나왔어요. 가격은 시간봉 고점 대비 -29.2%예요.",
+      "data": {
+        "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "dex": "pumpswap",
+        "symbol": "BEAT",
+        "name": "Heartbeat",
+        "token": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+        "quote": "SOL",
+        "priceUsd": 0.001444539099,
+        "fdvUsd": 1364045.00105183,
+        "liquidityUsd": 105674.2167,
+        "volume24hUsd": 10162335.1451367,
+        "volume1hUsd": 401456.816072477,
+        "change": {
+          "h1": 10.71,
+          "h6": 50.17,
+          "h24": 5637.44
+        },
+        "buys24h": 121344,
+        "sells24h": 99237,
+        "buyers24h": 13214,
+        "sellers24h": 11249,
+        "createdAt": "2026-12-12T05:15:17Z",
+        "ageHours": 16.8,
+        "url": "https://www.geckoterminal.com/solana/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+        "hourly": {
+          "volumeLast24h": 10167083.024307227,
+          "volumePrev24h": null,
+          "volumeShiftPct": null,
+          "last6hShareOfVolume": 0.18344374208953632,
+          "hoursSinceLastTrade": 0,
+          "sinceFirstCandlePct": 5628.465023414556,
+          "fromPeakPct": -29.2325166252979
+        },
+        "label": "BEAT (3yEa..)"
+      }
+    },
+    {
+      "id": "turnover",
+      "en": "TOWN traded 128x its pool liquidity in 24h ($7.44M vs $58.3K). High turnover on thin liquidity means prices can swing a lot on single trades.",
+      "ko": "TOWN은 24시간 동안 풀 유동성의 128배($7.44M 대 $58.3K)가 거래됐어요. 유동성이 얇은데 회전율이 높으면 거래 한 건에도 가격이 크게 움직일 수 있어요.",
+      "data": {
+        "x": 127.72147050775092
+      }
+    },
+    {
+      "id": "mover-volume-shift",
+      "en": "TWO volume fell 54% vs the previous 24h ($943K vs $2.03M) while price moved +49.8%.",
+      "ko": "TWO 거래량은 직전 24시간 대비 54% 줄었어요 ($943K 대 $2.03M). 같은 기간 가격은 +49.8% 움직였어요.",
+      "data": {
+        "volumeLast24h": 943428.551852132,
+        "volumePrev24h": 2034232.4988655578,
+        "volumeShiftPct": -53.622383263552265,
+        "last6hShareOfVolume": 0.18326427279958699,
+        "hoursSinceLastTrade": 0,
+        "sinceFirstCandlePct": 85.31151693815417,
+        "fromPeakPct": -49.87263397070767
+      }
+    }
+  ],
+  "thread": {
+    "en": [
+      {
+        "id": "hook",
+        "text": "Solana Daily Recap | 2026-12-13 (KST)\n\nSOL $57.58: +1.20% 24h, +1.95% 7d. Total crypto market cap: -0.91%. Volume $1.87B (-35.3% vs 24h ago).\n\nWhat moved on Solana today? Thread",
+        "xLength": 177
+      },
+      {
+        "id": "movers",
+        "text": "Biggest 24h movers (liquidity >= $100k, volume >= $250k, pool older than 48h):\n\nUp\nTWO +49.8% (vol $1.06M)\nPENGUIN +43.4% (vol $368K)\nmihao +29.3% (vol $420K)\n\nDown\nPONKE -25.2% (vol $606K)\nJOB -22.7% (vol $1.11M)\nPunch -20.3% (vol $2.40M)",
+        "xLength": 239
+      },
+      {
+        "id": "trending",
+        "text": "Trending Solana pools by CoinGecko (24h volume, buys per sell):\n\nBEAT (3yEa..) $10.2M buys/sells 1.22\nCALYPSO $4.35M buys/sells 1.14\nPunch $2.40M buys/sells 1.30\n\nBuy/sell counts show activity, not direction.",
+        "xLength": 208
+      },
+      {
+        "id": "new-pools",
+        "text": "Busiest new pools (< 24h old):\n\nBEAT (Hrk7..) 16h old, $14.8M vol / $162K liq, quiet 13h\nBEAT (3yEa..) 17h old, $10.2M vol / $106K liq, last-6h 18%\n\n\"last-6h\" = share of 24h volume in the latest 6 hours: a quick look at whether activity survived.",
+        "xLength": 246
+      },
+      {
+        "id": "outro",
+        "text": "Every line here is computed from CoinGecko API data (network: solana). No predictions.\n\nData: CoinGecko API @coingecko_api\nBy @HenriLee92 | Long Tail hackathon @superteam\nNFA",
+        "xLength": 174
+      }
+    ],
+    "ko": [
+      {
+        "id": "hook",
+        "text": "솔라나 데일리 리캡 | 2026-12-13 (KST)\n\nSOL $57.58: 24시간 +1.20%, 7일 +1.95%. 전체 시총은 -0.91%예요. 거래량 $1.87B(하루 전 대비 -35.3%). 🧵",
+        "xLength": 140
+      },
+      {
+        "id": "movers",
+        "text": "24시간 상승·하락 상위 (유동성 $100k↑, 거래량 $250k↑, 생성 48시간↑ 풀):\n\n상승\nTWO +49.8% (거래량 $1.06M)\nPENGUIN +43.4% (거래량 $368K)\nmihao +29.3% (거래량 $420K)\n\n하락\nPONKE -25.2% (거래량 $606K)\nJOB -22.7% (거래량 $1.11M)\nPunch -20.3% (거래량 $2.40M)",
+        "xLength": 254
+      },
+      {
+        "id": "trending",
+        "text": "코인게코 기준 솔라나 트렌딩 풀 (24시간 거래량, 매도 1건당 매수):\n\nBEAT (3yEa..) $10.2M 매수/매도 1.22\nCALYPSO $4.35M 매수/매도 1.14\nPunch $2.40M 매수/매도 1.30\n\n매수/매도 건수는 활동량일 뿐 방향이 아니에요.",
+        "xLength": 206
+      },
+      {
+        "id": "new-pools",
+        "text": "오늘 생긴 신규 풀 중 거래 상위:\n\nBEAT (Hrk7..) 16시간 전, $14.8M 거래량 / $162K 유동성, 13시간째 체결 없음\nBEAT (3yEa..) 17시간 전, $10.2M 거래량 / $106K 유동성, 최근6h 18%\n\n\"최근6h\"는 24시간 거래량 중 최근 6시간 비중이에요. 열기가 이어졌는지 보는 지표예요.",
+        "xLength": 257
+      },
+      {
+        "id": "outro",
+        "text": "이 리캡은 코인게코 API 온체인 데이터(solana)로 만들었고, 문장은 모두 수치에서 계산해요. 예측은 없어요.\n\nData: CoinGecko API @coingecko_api\n@HenriLee92 | Long Tail 해커톤 @superteam\n투자 권유 아님(NFA)",
+        "xLength": 200
+      }
+    ],
+    "limit": 280,
+    "note": "Korean characters count as 2 in X weighted length."
+  }
+}
