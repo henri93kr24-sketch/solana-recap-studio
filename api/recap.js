@@ -9,7 +9,10 @@ export default async function handler(req, res) {
       memo = { t: Date.now(), v: await buildRecap() };
     }
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+    const cc = 'public, s-maxage=300, stale-while-revalidate=600';
+    res.setHeader('Cache-Control', cc);
+    res.setHeader('CDN-Cache-Control', cc); // Vercel rewrites Cache-Control to plain 'public' otherwise
+    res.setHeader('Vercel-CDN-Cache-Control', cc);
     res.statusCode = 200;
     res.end(JSON.stringify(memo.v));
   } catch (e) {
