@@ -1,6 +1,7 @@
 # Solana Daily Recap Studio
 
 **Live demo:** https://solana-recap-studio.vercel.app  
+**Demo video (2:43):** https://x.com/HenriLee92/status/2132529847226519870  
 **Source code:** https://github.com/henri93kr24-sketch/solana-recap-studio  
 **Built by:** [@HenriLee92](https://x.com/HenriLee92)
 
